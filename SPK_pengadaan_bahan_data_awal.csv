@@ -1,0 +1,16 @@
+Kode Bahan,Nama Bahan,Harga Referensi (Rp),Stok Gudang (Unit),Pemakaian Bulan Ini (Unit),Satuan
+A01,Amplas 120,8000,30,120,Lembar
+A02,Amplas 150,8000,40,95,Lembar
+A03,Amplas 80,8500,20,135,Lembar
+A04,Biji Ambalan,1500,150,80,Pcs
+A05,Blockboard 18 mm,245000,5,45,Lembar
+A06,Breket Topi 1 Inci,2500,80,70,Pcs
+A07,Breket Topi 2 Inci,3000,75,65,Pcs
+A08,Breket Topi 1/2 Inci,2000,100,60,Pcs
+A09,Breket Topi 5/8 Inci,2200,95,55,Pcs
+A10,Breket Ujung,2500,60,75,Pcs
+A11,Cutter,15000,25,20,Pcs
+A12,Double Tip,35000,30,90,Roll
+A13,Doublemin 18 mm,230000,6,40,Lembar
+A14,Box Lampu,20000,40,25,Pcs
+A15,Ducting,25000,35,30,Batang
